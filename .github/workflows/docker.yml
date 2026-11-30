@@ -73,7 +73,7 @@ jobs:
       - name: Run tests ✅
         run: python3 -m pytest tests
         env:
-          TEST_IMAGE: "ucsb-pstat/rpython-notebook"
+          TEST_IMAGE: "dddlab/rpython-notebook"
 
       - name: Login to Docker Hub 🔐
         if: github.ref == 'refs/heads/main' || github.event_name == 'schedule'
